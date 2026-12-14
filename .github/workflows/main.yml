@@ -46,7 +46,7 @@ jobs:
           persist-credentials: false
 
       - name: Uninstall Rust
-        run: rustup self uninstall -y || brew uninstall rustup
+        run: rustup self uninstall -y || brew uninstall --force --ignore-dependencies rustup rust
 
       - name: Install uv with Python ${{ matrix.python-version }}
         uses: astral-sh/setup-uv@v10.4.2
