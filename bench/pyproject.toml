@@ -22,8 +22,8 @@ bench = "src:main"
 dev = [
   "nodejs-wheel-binaries>=24.19.0",
   "pyright>=1.1.414",
-  "ruff>=0.17.7",
-  "ty>=1.4.0",
+  "ruff>=0.17.8",
+  "ty>=1.5.0",
 ]
 
 [build-system]
