@@ -37,7 +37,7 @@ features = ["macros", "experimental-async"]
 
 [dependencies.gxhash-core]
 package = "gxhash"
-version = "3.5.0"
+version = "5.0.0"
 default-features = false
 
 [dependencies.tokio]
