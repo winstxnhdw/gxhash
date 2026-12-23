@@ -5,7 +5,7 @@ description = "Benchmark suite for GxHash"
 readme = "README.md"
 requires-python = ">=3.15.3"
 dependencies = [
-  "cityhash>=0.4.10",
+  "cityhash>=0.4.11",
   "gxhash",
   "metrohash>=0.4.1",
   "mmh3>=5.3.2",
