@@ -198,7 +198,7 @@ jobs:
           name: coverage
 
       - name: Upload coverage report to Codecov
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           disable_search: true
           fail_ci_if_error: true
@@ -206,7 +206,7 @@ jobs:
           files: lcov.info
 
       - name: Upload test results to Codecov
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           disable_search: true
           fail_ci_if_error: true
